@@ -1,4 +1,4 @@
-# Vlinder FC AIO — Custom 4-Layer Ornithopter Flight Controller
+# Butterfly FC AIO — Custom 4-Layer Ornithopter Flight Controller
 
 ![Status](https://img.shields.io/badge/Status-PCB%20Manufactured%20%7C%20Bring--up%20Next-blue)
 
