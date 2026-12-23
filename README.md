@@ -76,7 +76,7 @@ Although the Flywoo EL24E reported an active RF link (solid blue LED), the stand
 Setting `USART1` to **`400000 bps` (`BRR = 40`)** centers the UART inside the error-free window. *(Open check: measure single-bit width on `PA10` with an oscilloscope `2.50 µs` vs. `2.38 µs` to confirm whether the ~4.8% offset stems from receiver baud rate or `HSI16` clock drift.)*
 
 ## Early Flight Test Notes & Next Steps
-- **Powered hand test:** Felt bouncy with little net upward lift — likely due to the symmetric sine stroke, wing flex/stiffness, and servo speed limits near `6 Hz` at `50 Hz` PWM.
+- **Powered hand test:** Felt bouncy with little net upward lift likely due to the symmetric sine stroke, wing flex/stiffness, and servo speed limits near `6 Hz` at `50 Hz` PWM.
 - **Unpowered glide test (`T = 0`):** Exhibited a tail slide after a forward toss, indicating an aft center of gravity (CG) and/or excessive tail-up trim.
 
 <img src="images/butterfly_flap_demo.gif" alt="RC Butterfly Flapping Test" width="320" />
