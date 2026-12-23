@@ -62,7 +62,10 @@ Modular bare-metal HAL firmware with a fixed `50 Hz` (`20 ms`) control loop and 
 - [ ] Visual/short-circuit record & real 1S LiPo voltage-sag test under flapping load
 - [ ] Mechanical clearance check at `±55°` and live RF-off failsafe test (`~0.5 s` disarm)
 
-<img src="images/butterfly_assembled.jpg" alt="Assembled RC Butterfly Ornithopter" width="380" />
+<p align="center">
+  <img src="images/butterfly_assembled.jpg" alt="Assembled RC Butterfly Ornithopter" width="380" /><br/>
+  <sub>Assembled RC Butterfly ornithopter prototype</sub>
+</p>
 
 ### Debugging Highlight: `USART1` Noise Errors & `BRR` Sweep
 Although the Flywoo EL24E reported an active RF link (solid blue LED), the standard `420000 bps` setting (`BRR = 38`, `421052 bps` at `16 MHz`) produced recurring `ISR:4` (Noise Error) flags and dropped bytes with `bit 7 = 0`. A firmware `BRR` sweep (`34–41`) isolated the valid operating window:
@@ -79,7 +82,11 @@ Setting `USART1` to **`400000 bps` (`BRR = 40`)** centers the UART inside the er
 - **Powered hand test:** Felt bouncy with little net upward lift likely due to the symmetric sine stroke, wing flex/stiffness, and servo speed limits near `6 Hz` at `50 Hz` PWM.
 - **Unpowered glide test (`T = 0`):** Exhibited a tail slide after a forward toss, indicating an aft center of gravity (CG) and/or excessive tail-up trim.
 
-<img src="images/butterfly_flap_demo.gif" alt="RC Butterfly Flapping Test" width="320" />
+<p align="center">
+  <img src="images/butterfly_flap_demo.gif" alt="RC Butterfly Flapping Test" width="320" />
+  <sub>Assembled RC Butterfly ornithopter prototype</sub>
+</p>
+
 
 **Roadmap:**
 - [ ] Move CG forward to ~25–30% behind the leading edge and verify a stable unpowered forward glide
