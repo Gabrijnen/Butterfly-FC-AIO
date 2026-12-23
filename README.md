@@ -59,7 +59,7 @@ Modular bare-metal HAL firmware with a fixed `50 Hz` (`20 ms`) control loop and 
 - [x] USB-C enumeration (`COM12`, `115200` baud via `HSI48`) & SWD firmware flashing
 - [x] IMU `SPI1` communication (`ICM-42688-P`, Mode 3) & roll/pitch tracking (quantitative noise-floor check pending)
 - [x] External ELRS receiver UART (`USART1` CRSF DMA) & dual servo PWM response under load (`ELRS:1`, `ARM` toggles `CH5:191` ↔ `1792`, mixer verified to `-55°` clamp)
-- [ ] Visual/short-circuit record & real 1S LiPo voltage-sag test under flapping load
+- [ ] Real 1S LiPo voltage-sag test under flapping load
 - [ ] Mechanical clearance check at `±55°` and live RF-off failsafe test (`~0.5 s` disarm)
 
 <p align="center">
