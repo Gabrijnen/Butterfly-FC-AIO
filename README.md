@@ -83,7 +83,7 @@ Setting `USART1` to **`400000 bps` (`BRR = 40`)** centers the UART inside the er
 - **Unpowered glide test (`T = 0`):** Exhibited a tail slide after a forward toss, indicating an aft center of gravity (CG) and/or excessive tail-up trim.
 
 <p align="center">
-  <img src="images/butterfly_flap_demo.gif" alt="RC Butterfly Flapping Test" width="320" />
+  <img src="images/butterfly_flap_demo.gif" width="320" />
   <sub>Assembled RC Butterfly ornithopter prototype</sub>
 </p>
 
