@@ -73,7 +73,7 @@ Although the Flywoo EL24E reported an active RF link (solid blue LED), the stand
 | `38` | `421052 bps` | `0` | `0x4` (`NE`) | Dropped bytes (`b7 = 0`) |
 | `39–41` | `390243–410256 bps` | `1` | `0x0` | Clean CRSF frames |
 
-Setting `USART1` to **`400000 bps` (`BRR = 40`)** centers the UART inside the error-free window. *(Open check: measure single-bit width on `PA10` with an oscilloscope — `2.50 µs` vs. `2.38 µs` — to confirm whether the ~4.8% offset stems from receiver baud rate or `HSI16` clock drift.)*
+Setting `USART1` to **`400000 bps` (`BRR = 40`)** centers the UART inside the error-free window. *(Open check: measure single-bit width on `PA10` with an oscilloscope `2.50 µs` vs. `2.38 µs` to confirm whether the ~4.8% offset stems from receiver baud rate or `HSI16` clock drift.)*
 
 Other resolved bring-up catches:
 - **CubeMX pinout:** `USART1_TX` defaulted to `PC4`; reassigned to `PA9` with internal pull-up enabled on `PA10`.
